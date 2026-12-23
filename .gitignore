@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal memory
+memory/
+*.db
+*.sqlite
+*.sqlite3
+
+# Voice models and recordings
+voices/
+wake_model/
+*.wav
+*.onnx
+
+# Secrets
+.env
+.env.*
+secrets.json
+
+# IDE
+.idea/
+.vscode/
+
+# System
+Thumbs.db
+.DS_Store
