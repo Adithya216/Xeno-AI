@@ -1,48 +1,118 @@
-# Xeno AI – Personal Voice Assistant
+# Xeno AI – Personal AI Voice Assistant
 
-Xeno is a Python-based personal AI voice assistant designed to interact with users through voice commands and conversational AI.
+A Python-based personal AI voice assistant that combines local AI inference, voice interaction, conversational memory, and Windows desktop automation.
 
-The project combines speech recognition, wake-word detection, local language model integration, text-to-speech, conversational memory, and Windows automation to create a personalized desktop assistant.
+Xeno is designed to provide a personalized assistant experience using locally running AI models and modular Python components.
 
-## Features
+## Overview
 
-- Voice-based interaction
-- Wake-word detection
-- Speech recognition using Whisper
-- AI conversation using Ollama
-- Text-to-speech using Piper
-- Local conversational memory
-- Windows application and system control
-- Modular Python architecture
+Xeno allows users to interact with an AI assistant through voice and natural language. It integrates speech recognition, wake-word detection, a local language model, text-to-speech, persistent conversational memory, and desktop automation.
 
-## Technologies Used
+The project explores how multiple AI and automation technologies can work together to create a practical personal assistant.
 
-- Python
-- Ollama
-- Whisper
-- Vosk
-- Piper TTS
-- SQLite
-- Windows Automation
+## Key Features
 
-## Project Goal
+- **Voice Interaction:** Communicate with the assistant using spoken commands.
+- **Wake-Word Detection:** Activate the assistant using a predefined wake phrase.
+- **Speech Recognition:** Convert spoken input into text using Whisper.
+- **Local AI Inference:** Generate conversational responses using Ollama and a locally running language model.
+- **Text-to-Speech:** Convert AI responses into speech using Piper.
+- **Conversational Memory:** Store conversation history locally using SQLite.
+- **Windows Automation:** Perform selected desktop and application control tasks.
+- **Modular Architecture:** Separate components for voice processing, AI interaction, memory, and system control.
 
-To develop a personal AI assistant capable of understanding voice commands, responding intelligently, remembering conversations locally, and assisting with everyday desktop tasks.
+## System Architecture
 
-## Status
+```text
+        User Voice Input
+               |
+               v
+       Wake-Word Detection
+               |
+               v
+        Speech Recognition
+            (Whisper)
+               |
+               v
+        AI Conversation
+      (Ollama + Local LLM)
+               |
+         +-----+-----+
+         |           |
+         v           v
+   SQLite Memory   Windows
+                  Automation
+         |
+         v
+      AI Response
+         |
+         v
+      Piper TTS
+         |
+         v
+     Voice Output
+```
 
-Personal AI assistant project under active development.
+## Technology Stack
 
-## Future Improvements
+| Technology | Purpose |
+|---|---|
+| Python | Core application development |
+| Ollama | Local language model execution |
+| Whisper | Speech recognition |
+| Vosk | Wake-word detection |
+| Piper TTS | Speech synthesis |
+| SQLite | Local conversational memory |
+| Windows Automation | Desktop and system interaction |
 
-- Improved voice recognition
-- More reliable Windows automation
-- Better task execution
-- Enhanced conversational memory
-- Expanded assistant capabilities
+## Project Structure
+
+```text
+Xeno-AI/
+│
+├── snowpie.py
+├── snowpie_voice.py
+├── wake_test.py
+├── windows_control.py
+├── Modelfile
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Privacy
+
+Xeno is designed around local AI processing and local conversational memory.
+
+Conversation history is stored locally using SQLite. Voice models and personal memory files are excluded from the public GitHub repository.
+
+The assistant runs on the user's own computer, with local AI inference provided through Ollama.
+
+## Project Goals
+
+- Develop a practical personal AI assistant.
+- Integrate speech recognition with conversational AI.
+- Explore local language model deployment.
+- Implement persistent conversational memory.
+- Enable useful desktop automation.
+- Improve the reliability of natural voice interaction.
+
+## Future Development
+
+- Improve speech recognition accuracy.
+- Enhance contextual memory and retrieval.
+- Expand desktop automation capabilities.
+- Improve task execution and command handling.
+- Develop a more robust assistant architecture.
+
+## Project Status
+
+Personal AI assistant under active development.
 
 ## Developer
 
-Adithya Gudipati
+**Adithya Gudipati**
 
-GitHub: https://github.com/Adithya216
+GitHub: [Adithya216](https://github.com/Adithya216)
+
+Project Repository: [Xeno-AI](https://github.com/Adithya216/Xeno-AI)
